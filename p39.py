@@ -1,6 +1,6 @@
 dig = input("enter a digit: ")
-smallest = 0
+smallest = 9
 for i in dig:
-    if int(i) > largest:
-        largest = int(i)
-print(largest)
+    if int(i) < smallest:
+        smallest = int(i)
+print(smallest)
